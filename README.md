@@ -29,6 +29,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 
 | Date | Project | Status |
 | --- | --- | --- |
+| Through December 5, 2026 | [Infrastructure history and retrospective](lab-journal/pre-2026-12-06-retrospective.md) | Historical milestones documented |
 | December 6, 2026 | [Steam Headless deployment and consolidation preparation](lab-journal/2026-12-06.md) | Proof of concept successful |
 | December 7, 2026 | [Backup integrity, security assessment and Zero Trust access](lab-journal/2026-12-07.md) | Initial remediation validated; assessment ongoing |
 | December 13, 2026 | Physical hardware consolidation and dedicated GPU configuration | Planned |
