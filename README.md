@@ -14,6 +14,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - Steam Headless, Sunshine, and Moonlight remote gaming
 - Tailscale remote connectivity and Pi-hole DNS filtering
 - Infrastructure monitoring with Beszel
+- Identity-based remote application access with Cloudflare Access
 
 ## Hardware architecture
 
@@ -29,6 +30,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 | Date | Project | Status |
 | --- | --- | --- |
 | December 6, 2026 | [Steam Headless deployment and consolidation preparation](lab-journal/2026-12-06.md) | Proof of concept successful |
+| December 7, 2026 | [Backup integrity, security assessment and Zero Trust access](lab-journal/2026-12-07.md) | Initial remediation validated; assessment ongoing |
 | December 13, 2026 | Physical hardware consolidation and dedicated GPU configuration | Planned |
 
 ## Roadmap
@@ -36,14 +38,17 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - [x] Validate storage health and existing parity status
 - [x] Deploy Steam Headless with persistent game storage
 - [x] Verify local hardware-accelerated streaming alongside Plex
-- [ ] Refresh backups and prepare migration runbook
+- [x] Validate refreshed backup archives and SHA-256 checksums
+- [x] Implement and test identity-based access for an externally published application
+- [ ] Secure an off-server backup and prepare migration runbook
+- [ ] Complete security assessment and prioritize remaining remediation
 - [ ] Complete hardware consolidation and validate separate GPU workloads
 - [ ] Benchmark gaming performance and evaluate remote streaming
 - [ ] Develop network segmentation and an isolated Active Directory lab
 
 ## Skills developed
 
-Linux administration, containerization, GPU acceleration, network troubleshooting, infrastructure monitoring, disaster recovery, capacity planning, and change management.
+Linux administration, containerization, GPU acceleration, network troubleshooting, infrastructure monitoring, disaster recovery, capacity planning, identity and access management, security assessment, and change management.
 
 ## Documentation policy
 
