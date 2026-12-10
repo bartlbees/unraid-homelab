@@ -43,7 +43,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - [x] Verify local hardware-accelerated streaming alongside Plex
 - [x] Validate refreshed backup archives and SHA-256 checksums
 - [x] Implement and test identity-based access for an externally published application
-- [ ] Secure an off-server backup and prepare migration runbook
+- [x] Secure an off-server backup and prepare migration runbook
 - [ ] Complete security assessment and prioritize remaining remediation
 - [ ] Complete hardware consolidation and validate separate GPU workloads
 - [ ] Benchmark gaming performance and evaluate remote streaming
