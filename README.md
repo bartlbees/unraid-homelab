@@ -34,7 +34,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 | December 7, 2026 | [Backup integrity, security assessment and Zero Trust access](lab-journal/2026-12-07.md) | Initial remediation validated; assessment ongoing |
 | December 8, 2026 | [Hardware consolidation: migration planning and risk review](lab-journal/2026-12-08.md) | Planning recorded; readiness checks pending |
 | December 9, 2026 | [Migration readiness: storage, configuration and network continuity](lab-journal/2026-12-09.md) | Pre-migration checks recorded; recovery and hardware validation pending |
-| December 13, 2026 | Physical hardware consolidation and dedicated GPU configuration | Planned |
+| December 13, 2026 | [Physical hardware consolidation and dedicated GPU configuration](runbooks/2026-12-13-unraid-migration.pdf) | Planned |
 
 ## Roadmap
 
