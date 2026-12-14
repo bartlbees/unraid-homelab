@@ -4,7 +4,7 @@ Self-hosted infrastructure, Linux, Docker, networking, and cybersecurity homelab
 
 ## Project overview
 
-This repository documents my hands-on infrastructure projects, architectural decisions, troubleshooting, performance measurements, and migration procedures. My current project is consolidating a dedicated Unraid server and gaming desktop into a single host while preserving existing media services.
+This repository documents my hands-on infrastructure projects, architectural decisions, troubleshooting, performance measurements, and migration procedures. The dedicated Unraid server and gaming desktop have been physically consolidated into a single host. Existing media and network services have been restored; final reliability and dedicated Radeon gaming validation remain in progress.
 
 ## Current capabilities
 
@@ -18,12 +18,13 @@ This repository documents my hands-on infrastructure projects, architectural dec
 
 ## Hardware architecture
 
-| Component | Current | Planned |
+| Component | Previous | Current |
 | --- | --- | --- |
 | CPU | AMD FX-8350 | Ryzen 7 5700G |
-| RAM | 16 GB | 32 GB DDR4 |
-| Gaming GPU | Quadro P2200 | Radeon RX 6700 XT |
-| Plex GPU | Shared Quadro P2200 | Dedicated Quadro P2200 |
+| RAM | 16 GB DDR3 | 32 GB DDR4 |
+| Motherboard | AM3+ | ASUS TUF Gaming X570-Plus (Wi-Fi) |
+| Gaming GPU | Quadro P2200 (proof of concept) | Radeon RX 6700 XT (installed; gaming validation pending) |
+| Plex GPU | Shared Quadro P2200 | Dedicated Quadro P2200 (transcoding verified) |
 
 ## Lab journal
 
@@ -34,7 +35,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 | December 7, 2026 | [Backup integrity, security assessment and Zero Trust access](lab-journal/2026-12-07.md) | Initial remediation validated; assessment ongoing |
 | December 8, 2026 | [Hardware consolidation: migration planning and risk review](lab-journal/2026-12-08.md) | Planning recorded; readiness checks pending |
 | December 9, 2026 | [Migration readiness: storage, configuration and network continuity](lab-journal/2026-12-09.md) | Pre-migration checks recorded; recovery and hardware validation pending |
-| December 13, 2026 | [Physical hardware consolidation and dedicated GPU configuration](runbooks/2026-12-13-unraid-migration.pdf) | Planned |
+| December 13, 2026 | [Hardware consolidation and production service recovery](lab-journal/2026-12-13.md) · [Migration runbook](runbooks/2026-12-13-unraid-migration.pdf) | Hardware migrated; core services restored; final validation pending |
 
 ## Roadmap
 
@@ -45,7 +46,9 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - [x] Implement and test identity-based access for an externally published application
 - [x] Secure an off-server backup and prepare migration runbook
 - [ ] Complete security assessment and prioritize remaining remediation
-- [ ] Complete hardware consolidation and validate separate GPU workloads
+- [x] Complete physical hardware consolidation and restore existing core services
+- [ ] Configure UPS protection and validate a clean production reboot
+- [ ] Validate separate Radeon gaming and NVIDIA Plex workloads
 - [ ] Benchmark gaming performance and evaluate remote streaming
 - [ ] Develop network segmentation and an isolated Active Directory lab
 
