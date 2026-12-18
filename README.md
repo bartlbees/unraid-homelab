@@ -13,6 +13,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - Plex hardware-accelerated transcoding
 - Steam Headless, Sunshine, and Moonlight remote gaming
 - Tailscale remote connectivity and Pi-hole DNS filtering
+- CAKE Smart Queue Management (SQM) for latency control under load
 - Infrastructure monitoring with Beszel
 - Identity-based remote application access with Cloudflare Access
 
@@ -38,6 +39,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 | December 13, 2026 | [Hardware consolidation and production service recovery](lab-journal/2026-12-13.md) · [Migration runbook](runbooks/2026-12-13-unraid-migration.pdf) | Hardware migrated; core services restored; final validation pending |
 | December 15, 2026 | [Reboot checks, VPN routing and Steam Headless migration](lab-journal/2026-12-15.md) | Core services recovered and Radeon encoders detected |
 | December 16, 2026 | [Portal 2 and Plex benchmark and Radeon voltage test](lab-journal/2026-12-16.md) · [Session chart](lab-journal/assets/2026-12-16-gaming-plex.svg) · [Monitor](scripts/gaming-monitor.sh) | Concurrent GPU activity verified, stock voltage restored |
+| December 17, 2026 | [Flint 2 migration and bufferbloat testing](lab-journal/2026-12-17.md) | Router replaced, bufferbloat grade improved from B to A+ |
 
 ## Roadmap
 
@@ -55,7 +57,10 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - [ ] Confirm startup settings and refresh the off-server boot backup
 - [ ] Test a heavier game and capture Moonlight latency and frame statistics locally and over Tailscale
 - [ ] Repeat thermal measurements before deciding whether to keep a Radeon voltage offset
-- [ ] Install the Flint 2 and UPS during rewiring, then verify graceful shutdown and recovery
+- [x] Install the Flint 2 and verify local service access
+- [x] Compare loaded latency before and after enabling CAKE SQM
+- [ ] Back up the router configuration privately and retest remote access
+- [ ] Install the UPS and verify graceful shutdown and recovery
 - [ ] Develop network segmentation and an isolated Active Directory lab
 
 ## Skills developed
