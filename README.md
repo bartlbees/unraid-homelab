@@ -4,7 +4,7 @@ Self-hosted infrastructure, Linux, Docker, networking, and cybersecurity homelab
 
 ## Project overview
 
-This repository documents my hands-on infrastructure projects, architectural decisions, troubleshooting, performance measurements, and migration procedures. The dedicated Unraid server and gaming desktop have been physically consolidated into a single host. The RX 6700 XT now runs Steam Headless alongside Plex on the Quadro P2200. A local Portal 2 session demonstrated simultaneous GPU activity. Client latency, heavier games and remote streaming still need testing.
+This repository documents my hands-on infrastructure projects, architectural decisions, troubleshooting, performance measurements, and migration procedures. The dedicated Unraid server and gaming desktop have been physically consolidated into a single host. The RX 6700 XT now runs Steam Headless alongside Plex on the Quadro P2200. A local Portal 2 session demonstrated simultaneous GPU activity. I verified encrypted 1080p Plex Direct Play over cellular. Remote gaming latency and heavier games still need testing.
 
 ## Current capabilities
 
@@ -15,6 +15,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - Tailscale remote connectivity and Pi-hole DNS filtering
 - CAKE Smart Queue Management (SQM) for latency control under load
 - Infrastructure monitoring with Beszel
+- UPS monitoring over USB and email alerts for Unraid system events
 - Identity-based remote application access with Cloudflare Access
 
 ## Hardware architecture
@@ -40,6 +41,7 @@ This repository documents my hands-on infrastructure projects, architectural dec
 | December 15, 2026 | [Reboot checks, VPN routing and Steam Headless migration](lab-journal/2026-12-15.md) | Core services recovered and Radeon encoders detected |
 | December 16, 2026 | [Portal 2 and Plex benchmark and Radeon voltage test](lab-journal/2026-12-16.md) · [Session chart](lab-journal/assets/2026-12-16-gaming-plex.svg) · [Monitor](scripts/gaming-monitor.sh) | Concurrent GPU activity verified, stock voltage restored |
 | December 17, 2026 | [Flint 2 migration and bufferbloat testing](lab-journal/2026-12-17.md) | Router replaced, bufferbloat grade improved from B to A+ |
+| December 18, 2026 | [UPS monitoring and secure remote playback](lab-journal/2026-12-18.md) | Battery self-test passed, warning email received and 1080p Direct Play verified over cellular |
 
 ## Roadmap
 
@@ -54,13 +56,16 @@ This repository documents my hands-on infrastructure projects, architectural dec
 - [x] Verify storage, DNS and container recovery after a production reboot
 - [x] Validate separate Radeon gaming and NVIDIA Plex workloads during local gameplay
 - [x] Record a stock gaming and Plex performance baseline
-- [ ] Confirm startup settings and refresh the off-server boot backup
+- [x] Export the Unraid boot configuration after migration
+- [ ] Confirm startup settings and verify updated off-server backups
 - [ ] Test a heavier game and capture Moonlight latency and frame statistics locally and over Tailscale
 - [ ] Repeat thermal measurements before deciding whether to keep a Radeon voltage offset
 - [x] Install the Flint 2 and verify local service access
 - [x] Compare loaded latency before and after enabling CAKE SQM
-- [ ] Back up the router configuration privately and retest remote access
-- [ ] Install the UPS and verify graceful shutdown and recovery
+- [x] Back up the router configuration privately and retest remote access
+- [x] Install the UPS, verify battery transfer and test email alerts with a simulated warning
+- [x] Restrict Plex media access to read-only and verify encrypted remote Direct Play
+- [ ] Test graceful UPS shutdown and recovery, then measure battery runtime separately
 - [ ] Develop network segmentation and an isolated Active Directory lab
 
 ## Skills developed
